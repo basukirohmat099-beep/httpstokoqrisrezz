@@ -1,0 +1,2 @@
+# httpstokoqrisrezz
+🚀 Deployed via Bot
